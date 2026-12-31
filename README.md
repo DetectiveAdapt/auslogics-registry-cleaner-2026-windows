@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_auslogics-registry-cleaner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_auslogics-registry-cleaner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Auslogics Registry Cleaner 2026 is version 12.0.1.1 of the company's registry maintenance tool, published on 21 December 2026 as a 25.8 MB download. It scans the Windows registry for entries that no longer point anywhere, missing file associations, invalid shortcuts, startup leftovers and keys left behind by uninstalled programs, then repairs them while keeping an undo copy of everything it changes.
@@ -24,7 +24,7 @@ The checkup and essential repair features are free; the Pro licence adds schedul
 ![Auslogics Registry Cleaner report window listing processed registry keys and removed items](screenshots/auslogics-registry-cleaner-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_auslogics-registry-cleaner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_auslogics-registry-cleaner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -108,7 +108,7 @@ Removing broken entries and uninstall leftovers fixes the errors they cause, but
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_auslogics-registry-cleaner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_auslogics-registry-cleaner-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
